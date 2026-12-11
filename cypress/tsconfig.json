@@ -4,7 +4,12 @@
     "lib": ["ES2022", "DOM"],
     "types": ["cypress", "node"],
     "strict": true,
-    "noEmit": true
+    "noEmit": true,
+    "moduleResolution": "bundler",
+    "module": "ESNext",
+    "paths": {
+      "@/*": ["../src/*"]
+    }
   },
-  "include": ["**/*.ts"]
+  "include": ["**/*.ts", "../src/**/*.vue"]
 }

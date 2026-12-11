@@ -62,6 +62,9 @@ npm run test:e2e:open
 ### headless
 npm run test:e2e
 
+### component test
+npx cypress open --component
+
 ### Troubleshooting for CA-file (especially for VPN on corporate computer)
 
 If there are problems to download dependencies you can either export your root cert and do this:
