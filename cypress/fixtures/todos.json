@@ -1,0 +1,19 @@
+{
+  "todos": [
+    {
+      "id": 1,
+      "todo": "Learn Vue",
+      "completed": false,
+      "userId": 1
+    },
+    {
+      "id": 2,
+      "todo": "Learn Cypress",
+      "completed": false,
+      "userId": 1
+    }
+  ],
+  "total": 2,
+  "skip": 0,
+  "limit": 5
+}

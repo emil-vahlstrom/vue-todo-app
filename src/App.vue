@@ -20,11 +20,13 @@ onMounted(() => {
       <p>{{ todoCount }} todos</p>
     </div>
 
+    <!-- Listen for the TodoForm's custom 'add' event and pass the emitted todo text to the store's addTodo action. -->
     <TodoForm @add="store.addTodo"/>
 
     <div class="mt-4">
-      <p v-if="store.loading" class="text-muted">Loading...</p>
+      <p v-if="store.loading" class="text-muted" data-cy="loading">Loading...</p>
 
+      <!-- Show a TodoItem for each todo in the store, use its unique ID as the key, and pass the todo object as prop. -->
       <TodoItem
         v-for="todo in store.todos"
         :key="todo.id"

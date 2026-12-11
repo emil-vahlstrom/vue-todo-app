@@ -8,6 +8,7 @@ export interface Todo {
     userId: number
 }
 
+// Define and export a Pinia store with the unique ID 'todos', using the setup function to declare its state, getters, and actions.
 export const useTodoStore = defineStore('todos', () => {
     const todos = ref<Todo[]>([])
     const loading = ref(false)
